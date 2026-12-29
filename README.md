@@ -42,7 +42,8 @@ Además incluye filtros por periodo, categoría, ciudad y canal; vista en dólar
 Requiere Python 3 (probado con 3.12) y conexión a internet para instalar las dependencias.
 
 ```bash
-cd dashboard-ecommerce
+clone : https://github.com/wgekko/app-dashboard-ecommerce-streamlit
+cd app-dashboard-ecommerce-streamlit
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -147,3 +148,13 @@ Las 7 pruebas cubren el arranque, los filtros, los cálculos principales, la val
 | No se puede mostrar en pesos | Pulsar «Actualizar cotización oficial»; requiere internet |
 | Los datos no tienen el formato esperado | Revisar nombres de archivos y columnas |
 | `ModuleNotFoundError` | Activar el entorno virtual y reinstalar `requirements.txt` |
+
+
+video demo 
+
+
+
+
+https://github.com/user-attachments/assets/3bf3006c-c262-4b7f-9542-16433549f426
+
+
